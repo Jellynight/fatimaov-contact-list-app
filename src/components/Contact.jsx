@@ -6,7 +6,7 @@ function Contact({ name, phone, email, address, id, onDeleteContact }) {
 
     return (
         <>
-            <div className="d-flex border justify-content-between p-3 mx-auto" style={{ width: 750 }}>
+            <div id="contact-container" className="d-flex border justify-content-between p-3 mx-auto" style={{ width: 750 }}>
                 <div className="d-flex align-items-center gap-3">
                     <div className="p-3" style={{ width: 150 }}>
                         <img src="https://freesvg.org/img/abstract-user-flat-4.png" alt="profile photo" className="img-fluid" />
